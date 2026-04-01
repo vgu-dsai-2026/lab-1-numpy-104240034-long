@@ -505,9 +505,6 @@ def build_feature_matrix(paths: list[Path], kernel: np.ndarray) -> tuple[np.ndar
     x_list = []
     y_list = []
 
-    label_to_int = {}
-    current_label_id = 0
-
     class_names = sorted({path.parent.name for path in paths})
     label_to_int = {name: idx for idx, name in enumerate(class_names)}
 
